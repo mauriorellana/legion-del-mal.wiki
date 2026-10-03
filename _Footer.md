@@ -1,1 +1,1 @@
-Agregar un custom footer para mi wiki
+Custom footer para mi wiki
