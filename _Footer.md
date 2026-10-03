@@ -1,0 +1,1 @@
+Agregar un custom footer para mi wiki
